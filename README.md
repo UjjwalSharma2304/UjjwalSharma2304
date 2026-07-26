@@ -3,7 +3,7 @@
 ###  About Me
 I am a Computer Science and Engineering student driven by the challenge of translating complex problems into scalable, efficient applications. My primary focus lies in full-stack development, where I bridge the gap between seamless user experiences and powerful backend architecture to engineer websites and tools that solve tangible, real-world problems.
 
-* 🎓 **Current Pursuit:** B.Tech in CSE (ID: 25BCE11120)
+* 🎓 **Current Pursuit:** B.Tech in CSE 
 * 💻 **Primary Domains:** Full-Stack Development, Problem-Solving, and Software Architecture
 * 🚀 **Current Operations:** Focusing on developing personal projects, mastering new technical stacks, and continuous learning.
   
