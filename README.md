@@ -30,11 +30,11 @@ I am a Computer Science and Engineering student driven by the challenge of trans
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UjjwalSharma2304&show_icons=true&theme=radium" alt="Ujjwal's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UjjwalSharma2304&show_icons=true&theme=radium"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UjjwalSharma2304&theme=radium" alt="Ujjwal's Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UjjwalSharma2304&theme=radium"/>
 </div>
 
 ---
