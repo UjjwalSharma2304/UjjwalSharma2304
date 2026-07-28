@@ -27,10 +27,5 @@ I am a Computer Science and Engineering student driven by the challenge of trans
 
 ---
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UjjwalSharma2304&theme=radium"/>
-</div>
-
----
-<div align="center">
   <i>Learning stuff, one code at a time...</i>
 </div>
